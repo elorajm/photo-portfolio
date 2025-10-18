@@ -1,70 +1,62 @@
-# Getting Started with Create React App
+Overview
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a responsive photography portfolio web application built with React. The goal of this project was to strengthen my understanding of React components, routing, and state management while creating a dynamic and visually appealing front-end experience. As a software developer, my purpose was to learn how to organize code into reusable components, manage user interaction with state, and apply styling for a clean, modern design.
 
-## Available Scripts
+This application runs locally using React’s built-in development server. To start the test server, open a terminal in the project folder and run the following command:
 
-In the project directory, you can run:
+npm start
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Once the server starts, open a web browser 
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+From there, the home page of the application will automatically appear.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The purpose of writing this software was to gain real experience developing a professional single-page web application (SPA). It allowed me to practice creating interactive pages that respond to user input, work with dynamic data, and implement routing between pages using React Router.
 
-### `npm run build`
+[Software Demo Video](https://www.youtube.com/watch?v=O4nspUHm-GQ)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Web Pages
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+This web application includes three main pages:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Home Page:
+The home page introduces the photographer and includes a short description, a tagline, and a large hero image. It also contains two interactive buttons: one that navigates to the gallery page and another that takes the user to the contact page.
 
-### `npm run eject`
+Gallery Page:
+The gallery page dynamically displays photographs that are stored in a JavaScript data file. The user can filter images by category, such as nature, animals, or travel. Each photo is displayed as a card with a title and caption. When a user clicks “View,” a lightbox modal appears, showing a larger version of the image and its description.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Contact Page:
+The contact page features a fully interactive form that allows visitors to submit their name, email, and message. The form includes validation for required fields and displays a thank-you message once the submission is successful. This form demonstrates user feedback and conditional rendering using React state.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Development Environment
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+This project was developed using Visual Studio Code as the primary editor. The development server runs through Node.js using the npm start command from React’s setup.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+The main programming language used is JavaScript (ES6).
+The framework used is React, along with the React Router Dom library for navigation and routing.
+Styling was done using CSS with custom variables and responsive layouts.
 
-## Learn More
+Useful Websites
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+React Official Documentation
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+React Router Documentation
 
-### Code Splitting
+MDN Web Docs – JavaScript
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+W3Schools – CSS Reference
 
-### Analyzing the Bundle Size
+YouTube – React Tutorial for Beginners
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Future Work
 
-### Making a Progressive Web App
+Add a real email service connection to the contact form using EmailJS or a backend API.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Add image upload functionality to allow adding new photos directly from the web interface.
 
-### Advanced Configuration
+Implement dark/light mode toggle for user customization.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Optimize image loading for faster performance on mobile devices.
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Add animation transitions when changing between categories or opening the lightbox viewer.
